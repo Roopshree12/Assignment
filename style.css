@@ -1,0 +1,598 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+/* Hearder:Navbar  */
+nav {
+    background-color: rgba(220, 213, 213, 0.837);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    height: 134px;
+    margin: 0 auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+
+/* Left: Logo */
+.nav-left {
+    height: 31.59px;
+    width: 139px;
+    margin-left: 30px;
+
+}
+
+/*  Middle: Navigation Links */
+
+.nav-center {
+    display: flex;
+    height: 64px;
+    width: 703px;
+    font-size: 20px;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    list-style: none;
+    border-radius: 100px;
+    padding: 12px;
+    background-color: black;
+    background: linear-gradient(180deg, #1c1c1c, #0f0f0f);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+}
+
+.anch {
+    width: 80px;
+    height: 40px;
+    border-radius: 100px;
+    padding: 14px;
+    background-color: rgb(62, 56, 56);
+    color: white;
+}
+
+.nav-center a:hover {
+    background-color: #444;
+}
+
+/*  Right: CTA Buttons */
+
+.nav-right button {
+    height: 74px;
+    width: 313px;
+    font-size: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    align-items: center;
+    border-radius: 100px;
+    background-color: black;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+
+    background: linear-gradient(180deg, #1c1c1c, #0f0f0f);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+
+}
+
+
+
+
+/* Section:Hero */
+
+h1,
+h3,
+h4 {
+    color: white;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    width: 100%;
+   
+}
+
+
+/* Hero-Left */
+
+
+.face {
+    display: flex;
+    align-items: center;
+}
+
+.face img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    object-fit: cover;
+    margin-left: -12px;
+    margin-bottom: 20px;
+}
+
+.h3 {
+    height: 41px;
+    width: 207px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    background: linear-gradient(180deg, #070707 0%, #0f0f0f 100%);
+    margin-bottom: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow:  0 10px 30px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.09);
+
+}
+
+h1 {
+    width: 1000px;
+    height: 247;
+    font-size: 96px;
+    margin-bottom: 20px;
+    /* display: flex; */
+    /* justify-content: space-evenly; */
+
+
+}
+
+.cta img {
+    width: 36px;
+    height: 36px;
+}
+
+.cta-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.cta-title {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.cta-subtitle {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-center;
+    gap: 20px;
+    /* Do rows ke beech ka gap */
+    width: 90%;
+    max-width: 900px;
+    margin-top: 40px;
+}
+
+.row {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 50px;
+    /* Logos ke beech ka horizontal gap */
+}
+
+/* Second row ko thoda shift karne ke liye aur narrow banane ke liye */
+.row.bottom {
+    padding-top: 10px;
+}
+
+.logo-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-img img {
+    max-width: 150px;
+    /* Aap logos ka size yahan se adjust kar sakte hain */
+    height: auto;
+    /* filter: brightness() invert(1); */
+    /* Agar logos black hain toh unhe white karne ke liye */
+    opacity: 0.9;
+}
+
+
+.text {
+    width: 550px;
+    height: 45;
+    /* font-style: normal; */
+    /* font-size: 20px; */
+    margin-bottom: 20px;
+}
+
+
+
+.cta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 14px 20px;
+    border-radius: 14px;
+    margin-top: 80px;
+
+    /* background: linear-gradient(#454040, #000000); */
+    border: 1px solid #333;
+
+    /* width: fit-content; */
+    height: 113px;
+    width: 357px;
+}
+
+.cta img {
+    height: 50px;
+    width: 50px;
+}
+
+.cta-title {
+    font-size: 18px;
+}
+
+.cta-subtitle {
+    font-size: 12px;
+}
+
+.left {
+    margin-top: 270px;
+    margin-left: 100px;
+}
+
+
+
+.sec-left {
+    margin-left: 100px;
+    margin-top: 60px;
+}
+
+
+/* Hero-Right */
+
+.hero-right {
+    display: flex;
+    flex: 0.8;
+    gap: 20px;
+    z-index: 1;
+}
+
+.cloumn {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 20px;
+}
+
+.cloumn:nth-child(1) {
+    margin-top: 134px;
+}
+
+.cloumn:nth-child(2) {
+    margin-top: -10px;
+}
+
+.cloumn:nth-child(3) {
+    margin-top: 134px;
+}
+
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    border: 5px;
+    object-fit: cover;
+
+    display: block;
+}
+
+
+@media (max-width: 1199px) {
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        padding-top: 120px;
+    }
+
+    h1 {
+        font-size: 64px;
+        width: 100%;
+    }
+
+    .left {
+        margin-left: 40px;
+        margin-top: 80px;
+    }
+
+    .cloumn:nth-child(2) {
+        transform: translateY(-40px);
+        /* stagger kam */
+    }
+
+    .cloumn:nth-child(3) {
+        transform: translateY(20px);
+    }
+}
+
+@media (max-width: 767px) {
+
+    nav {
+        height: 80px;
+        padding: 0 16px;
+    }
+
+    .nav-center {
+        display: none;
+        /* mobile me hide */
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 100px;
+    }
+
+    .left {
+        margin: 0;
+        padding: 0 20px;
+        text-align: left;
+    }
+
+    h1 {
+        font-size: 40px;
+        line-height: 1.2;
+        width: 100%;
+    }
+
+    .text {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .hero-right {
+        margin-top: 40px;
+        flex-direction: row;
+    }
+
+    .cloumn {
+        margin-top: 0 !important;
+        /* stagger hata do */
+        transform: none !important;
+    }
+
+    .photo img {
+        height: auto;
+    }
+}
+
+
+
+
+/* Services Section Styles */
+.services {
+    background-color: #ffffff;
+    padding: 100px 20px;
+    color: #000;
+    text-align: center;
+}
+
+.services-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: #10132C;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #10132C;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+/* .italic-text {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: #333;
+} */
+
+.section-subtitle {
+    color: #10132C;
+    font-size: 18px;
+    margin-bottom: 60px;
+}
+
+/* 2. Phone Screen (Max-width: 768px) */
+@media (max-width: 768px) {
+
+    /* Navbar adjust karein */
+    .nav-center {
+        display: none;
+        /* Mobile par navigation links aksar menu mein hote hain, yahan hum space ke liye hide kar rahe hain */
+    }
+
+    nav {
+        height: 80px;
+        padding: 0 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+        display: block;
+        /* Grid se block mein switch */
+    }
+
+    .hero-left {
+        padding: 120px 20px 50px 20px;
+        /* Center content for mobile */
+        text-align: center;
+    }
+
+    .left,
+    .sec-left {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    h1 {
+        font-size: 48px;
+        width: 100%;
+    }
+
+    .text {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .cta {
+        margin: 40px auto;
+        /* Mobile par button center karein */
+    }
+
+    /* Logos Grid */
+    .logo-container {
+        width: 100%;
+        align-items: center;
+    }
+
+    .row {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .row.bottom {
+        padding-left: 0;
+        /* Mobile par staggered effect hata dein kyunki space kam hota hai */
+    }
+
+    /* Hero Right (Images) */
+    .hero-right {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 20px;
+    }
+
+    .cloumn:nth-child(2),
+    .cloumn:nth-child(3) {
+        margin-top: 0;
+        /* Mobile par images ka zigzag layout hata dein taaki clean dikhe */
+    }
+
+    /* Services Section */
+    .section-title {
+        font-size: 28px;
+    }
+
+    .service-card {
+        padding: 20px;
+        flex-direction: column;
+        /* Icon niche chala jayenge */
+        text-align: center;
+    }
+
+    .icon-circle {
+        margin-top: 15px;
+    }
+}
+
+/* 3. Small Phone (Max-width: 480px) */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    .nav-right button {
+        width: auto;
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+
+/* Service Cards / Accordion Style */
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.service-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fcfcfc;
+    border: 1px solid #f0f0f0;
+    padding: 35px 45px;
+    border-radius: 12px;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border-color: #ddd;
+}
+
+.card-content h3 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    /* font-weight: 20; */
+    color: black;
+    /* font-family: "Poppins", sans-serif; */
+    /* font-weight: 100; */
+    font-style: normal;
+}
+
+.card-content p {
+    color: black;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.icon-circle {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #040404;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 300;
+    color: #333;
+    transition: 0.3s;
+}
+
+.service-card:hover .icon-circle {
+    background-color: #000;
+    color: #fff;
+    border-color: #000;
+}
